@@ -1,0 +1,4 @@
+# never published: skills, keys, raw AI files
+.claude/
+.env
+assets/src/
